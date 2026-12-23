@@ -1,0 +1,369 @@
+{
+  "title": "Indian D2C skincare: a competitor ad teardown | CMO++",
+  "description": "Five Indian skincare brands, 275 ads from the Meta and Google ad libraries: what they say, how well, and the gap.",
+  "share_image": "https://sakshibhatiaaa-creator.github.io/cmo-plusplus-ad-intel/social-preview.png",
+  "branding": {
+    "name": "CMO",
+    "suffix": "++",
+    "url": "https://cmoplusplus.com",
+    "main": "#1b412e",
+    "accent": "#873e00",
+    "google_fonts": true
+  },
+  "nav": [
+    {
+      "label": "Get the free skill",
+      "url": "https://github.com/sakshibhatiaaa-creator/cmo-plusplus-ad-intel"
+    }
+  ],
+  "headline": "Five skincare brands. 150 ads.",
+  "headline_accent": "No customer reviews.",
+  "lede": "We read what Minimalist, Mamaearth, The Derma Co., Dot & Key and Plum are running in India. They sell percentages, lab language and deals. In the ad copy we could read, not one quotes a customer review.",
+  "brands": [
+    {
+      "name": "Minimalist",
+      "mix": {
+        "offer": 13,
+        "problem": 9,
+        "product": 7,
+        "lifestyle": 1
+      },
+      "cover": "min-b2g3",
+      "longest_days": 218
+    },
+    {
+      "name": "Mamaearth",
+      "mix": {
+        "offer": 19,
+        "product": 5,
+        "none": 6
+      },
+      "cover": "mama-rice",
+      "longest_days": 55
+    },
+    {
+      "name": "The Derma Co.",
+      "mix": {
+        "offer": 7,
+        "problem": 17,
+        "product": 1,
+        "lifestyle": 1,
+        "none": 4
+      },
+      "cover": "derma-spf",
+      "longest_days": 568
+    },
+    {
+      "name": "Dot & Key",
+      "mix": {
+        "problem": 8,
+        "product": 22
+      },
+      "cover": "dk-cica",
+      "longest_days": 707
+    },
+    {
+      "name": "Plum",
+      "mix": {
+        "product": 30
+      },
+      "cover": "plum-cera",
+      "longest_days": 404
+    }
+  ],
+  "findings": [
+    {
+      "title": "Four of the five sell the percentage",
+      "text": "\"86% pure Vitamin C\" at Minimalist, \"99.99% pure niacinamide\" at Plum. Naming the active was once a point of difference. Here it is close to the baseline. Only Mamaearth leaves it out of its sampled copy.",
+      "images": [
+        {
+          "name": "min-custom",
+          "alt": "Minimalist ad for a 2% Granactive Retinoid cream"
+        },
+        {
+          "name": "plum-14d",
+          "alt": "Plum ad for a rice water and 10% niacinamide serum"
+        }
+      ]
+    },
+    {
+      "title": "The category is split on discounts",
+      "text": "Mamaearth leads 18 of 30 ads with Buy 1 Get 1. Minimalist runs one coupon across nine ads. Dot & Key and Plum show no discount code in their sampled copy at all.",
+      "images": [
+        {
+          "name": "mama-flakes",
+          "alt": "Mamaearth Kannada-language Buy 1 Get 1 shampoo ad"
+        },
+        {
+          "name": "min-b2g3",
+          "alt": "Minimalist ad: three products at the cost of two"
+        }
+      ]
+    },
+    {
+      "title": "The Derma Co. sells through Blinkit",
+      "text": "12 of its 30 ads send people to Blinkit, with hooks for the moment of need: \"Forgot your sunscreen?\" Minimalist sends two to Zepto. The other three mention no quick-commerce app in their copy.",
+      "images": [
+        {
+          "name": "derma-spf",
+          "alt": "The Derma Co. sunscreen ad with a Shop on Blinkit button"
+        },
+        {
+          "name": "min-zepto",
+          "alt": "Minimalist moisturiser ad for Zepto"
+        }
+      ]
+    }
+  ],
+  "longevity": {
+    "title": "Dot & Key has the longest-running ad",
+    "text": "Days served by each brand's longest-running Google ad, from a sample of 25 per brand. Long runs usually mean an ad is still earning its place."
+  },
+  "ads": [
+    {
+      "id": "27248168881500963",
+      "brand": "Minimalist",
+      "quote": "Science-backed skincare that fits your budget. Buy any 2 Minimalist products, get a FREEBIE of your choice!",
+      "hook": 3,
+      "offer": 5,
+      "cta": 4,
+      "risk": 1,
+      "image": "min-b2g3"
+    },
+    {
+      "id": "2654360888310023",
+      "brand": "Minimalist",
+      "quote": "Minimalist moisturizers for every skin need, starting at just ₹199. Get yours on Zepto, delivered in minutes.",
+      "hook": 3,
+      "offer": 4,
+      "cta": 5,
+      "risk": 1,
+      "image": "min-zepto"
+    },
+    {
+      "id": "1396813229182901",
+      "brand": "Minimalist",
+      "quote": "Clean beauty deserves a clean aesthetic.",
+      "hook": 2,
+      "offer": 4,
+      "cta": 4,
+      "risk": 1,
+      "image": "min-pouch"
+    },
+    {
+      "id": "1700335027907222",
+      "brand": "Minimalist",
+      "quote": "Your skin isn't generic; your skincare shouldn't be either.",
+      "hook": 4,
+      "offer": 1,
+      "cta": 4,
+      "risk": 2,
+      "image": "min-custom"
+    },
+    {
+      "id": "1571114231310679",
+      "brand": "Minimalist",
+      "quote": "Struggling with breakouts, blackheads, or oily skin?",
+      "hook": 4,
+      "offer": 1,
+      "cta": 3,
+      "risk": 4,
+      "image": "min-acne"
+    },
+    {
+      "id": "924569427411748",
+      "brand": "Mamaearth",
+      "quote": "Your scalp isn't a snow globe! ❄️",
+      "hook": 5,
+      "offer": 5,
+      "cta": 4,
+      "risk": 1,
+      "image": "mama-snow"
+    },
+    {
+      "id": "1665621654395222",
+      "brand": "Mamaearth",
+      "quote": "Flakes showing up uninvited? 🚫",
+      "hook": 4,
+      "offer": 5,
+      "cta": 4,
+      "risk": 1,
+      "image": "mama-flakes"
+    },
+    {
+      "id": "1166813642586560",
+      "brand": "Mamaearth",
+      "quote": "Glass skin starts with the right cleanse ✨",
+      "hook": 3,
+      "offer": 1,
+      "cta": 4,
+      "risk": 2,
+      "image": "mama-rice"
+    },
+    {
+      "id": "1519913423143716",
+      "brand": "Mamaearth",
+      "quote": "🚨Buy 1 Get 1 Sale is LIVE🚨",
+      "hook": 2,
+      "offer": 4,
+      "cta": 3,
+      "risk": 1,
+      "no_image_note": "Creator video"
+    },
+    {
+      "id": "1640742124015508",
+      "brand": "The Derma Co.",
+      "quote": "Forgot your sunscreen? Don't let the sun catch you off guard!",
+      "hook": 4,
+      "offer": 3,
+      "cta": 5,
+      "risk": 2,
+      "image": "derma-spf"
+    },
+    {
+      "id": "1666477835210687",
+      "brand": "The Derma Co.",
+      "quote": "The Sale you've been waiting for is officially live🤩",
+      "hook": 2,
+      "offer": 5,
+      "cta": 4,
+      "risk": 3,
+      "image": "derma-bff"
+    },
+    {
+      "id": "4799795086901635",
+      "brand": "The Derma Co.",
+      "quote": "Uneven skin tone? Visible pores?",
+      "hook": 4,
+      "offer": 3,
+      "cta": 4,
+      "risk": 3,
+      "no_image_note": "Creator video"
+    },
+    {
+      "id": "2359526928130498",
+      "brand": "The Derma Co.",
+      "quote": "Dandruff solved😱",
+      "hook": 3,
+      "offer": 1,
+      "cta": 3,
+      "risk": 3,
+      "no_image_note": "Creator video"
+    },
+    {
+      "id": "1620471816533946",
+      "brand": "Dot & Key",
+      "quote": "Oily skin all day? Cica crew to the rescue!",
+      "hook": 4,
+      "offer": 1,
+      "cta": 4,
+      "risk": 2,
+      "image": "dk-cica"
+    },
+    {
+      "id": "1807544117054653",
+      "brand": "Dot & Key",
+      "quote": "Dry, Dehydrated skin? We don't know her",
+      "hook": 4,
+      "offer": 1,
+      "cta": 4,
+      "risk": 4,
+      "image": "dk-dry"
+    },
+    {
+      "id": "1114231024439662",
+      "brand": "Dot & Key",
+      "quote": "Sunscreen that feels light on skin, yet strong on sun!☀️",
+      "hook": 3,
+      "offer": 1,
+      "cta": 4,
+      "risk": 2,
+      "image": "dk-vitcspf"
+    },
+    {
+      "id": "1075679512117711",
+      "brand": "Plum",
+      "quote": "Powered by 99.99% pure niacinamide & Japanese rice water perfected over 400 years",
+      "hook": 3,
+      "offer": 1,
+      "cta": 4,
+      "risk": 4,
+      "image": "plum-14d"
+    },
+    {
+      "id": "956549013985700",
+      "brand": "Plum",
+      "quote": "Say hello to Plum's Black Rice & 10% Niacinamide-TXA Jelly Serum.",
+      "hook": 2,
+      "offer": 1,
+      "cta": 4,
+      "risk": 3,
+      "image": "plum-txa"
+    },
+    {
+      "id": "1759894105051403",
+      "brand": "Plum",
+      "quote": "Powered by CeraSense™",
+      "hook": 3,
+      "offer": 3,
+      "cta": 4,
+      "risk": 2,
+      "image": "plum-cera"
+    },
+    {
+      "id": "2499119163832747",
+      "brand": "Plum",
+      "quote": "Plum delivers clinically backed 2x hydration with oil control",
+      "hook": 2,
+      "offer": 1,
+      "cta": 4,
+      "risk": 3,
+      "no_image_note": "Creator video"
+    }
+  ],
+  "claims": [
+    {
+      "brand": "Minimalist",
+      "quote": "50% reduction in blackheads in just 28 days",
+      "note": "We saw no study reference in the copy or creative."
+    },
+    {
+      "brand": "Plum",
+      "quote": "visibly fades blemishes & acne marks in just 14 days",
+      "note": "The creative carries a small footnote. The ad copy does not."
+    },
+    {
+      "brand": "Dot & Key",
+      "quote": "Heals dry, damaged skin",
+      "note": "Reads closer to a medical claim than a cosmetic one."
+    },
+    {
+      "brand": "The Derma Co.",
+      "quote": "Dandruff solved",
+      "note": "Nothing in the caption qualifies it. We did not review the full video."
+    },
+    {
+      "brand": "Mamaearth",
+      "quote": "India's No.1 Rice Face Wash",
+      "note": "Done well: the creative cites its market-share source."
+    }
+  ],
+  "gap": {
+    "lead": "The open space is",
+    "accent": "the customer.",
+    "text": "We found no star rating or customer review in the copy of these ads. For a brand with strong reviews, that looks like the least crowded proof in this sample.",
+    "links": [
+      {
+        "label": "Ask for your category",
+        "url": "mailto:sakshi@cmoplusplus.com?subject=Ad%20teardown"
+      },
+      {
+        "label": "Or run it yourself, free",
+        "url": "https://github.com/sakshibhatiaaa-creator/cmo-plusplus-ad-intel"
+      }
+    ]
+  },
+  "method": "Data from the Meta Ad Library (30 active ads per brand page), Google Ads Transparency Center (25 per brand domain) and LinkedIn Ad Library (a name search of the last 90 days found no ads from these brands), pulled on 21 December 2026 for India. These are samples, not totals. Ten Meta ads had no readable copy and are counted, not scored. Scores use the ad copy with the still image or opening frame; full videos were not watched. The libraries do not show spend or results for commercial ads in India, so nothing here estimates either.",
+  "credit": "Built by Sakshi D. Bhatia, CMO++. sakshi@cmoplusplus.com",
+  "disclaimer": "Independent and not affiliated with or commissioned by any brand shown. Ads are reproduced for review and commentary, and belong to their owners. To request removal, email us."
+}

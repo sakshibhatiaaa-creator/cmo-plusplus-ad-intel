@@ -1,6 +1,6 @@
 {
   "name": "cmo-plusplus-ad-intel",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Competitor ad intelligence for Claude: pulls live ads from the Meta, Google and LinkedIn ad libraries via Apify, classifies and scores every ad on hook, offer, claim risk and call to action, and builds a report with the real creatives and the category gap.",
   "author": {
     "name": "Sakshi D. Bhatia, CMO++"

@@ -22,11 +22,11 @@ What to look at, top to bottom:
 
 | Section | What it tells you |
 |---|---|
-| What stands out | Six findings about the category |
-| Brand by brand | Each brand's mix of offer, problem, product and creator ads |
-| The best three ads | Ranked on hook + offer + call to action |
-| Every scored ad | 20 messages with scores and a link to the live ad |
-| Claim-risk watchlist | Claims a regulator or buyer might ask a brand to prove |
+| What each brand leads with | Each brand's mix of offer, problem, product and creator ads |
+| What stands out | Three findings, with the ads behind them |
+| Longest-running ads | What each brand keeps paying for on Google |
+| Browse the ads | 20 scored messages, each linked to the live ad |
+| Claims worth checking | Claims a regulator or buyer might ask a brand to prove |
 | Open space | What the category is not saying |
 
 Findings include:
@@ -36,7 +36,7 @@ Findings include:
 - The Derma Co. sends 12 of 30 ads straight to Blinkit.
 - One Dot & Key video has served on Google on 707 days. None of Mamaearth's 25 sampled creatives has passed 55.
 
-The demo shows one ad image as an example. Your own report shows the images for your scored Meta ads. Ads change daily and may have stopped running, so your results will differ.
+The demo shows the ad images (creator videos are linked instead). Your own report carries your company name and colours. Ads change daily and may have stopped running, so your results will differ.
 
 ---
 
@@ -48,11 +48,13 @@ About 10 minutes to set up, once.
 
 1. A Claude account.
 2. An Apify account of your own ([apify.com](https://apify.com)). Apify is the service that reads the ad libraries.
-3. A budget of about USD 1 to 3 per report, paid by you to Apify. Apify's free plan included USD 5 of usage a month in December 2026; check [current pricing](https://apify.com/pricing).
+3. A budget of about USD 3 per report (six brands, one country), paid by you to Apify. Apify's free plan included USD 5 of usage a month in December 2026; check [current pricing](https://apify.com/pricing).
 
 ### Step 1: protect your budget
 
 In Apify Console, open **Billing**, then the **Limits** tab, and set the usage limit you are comfortable with.
+
+Before the first paid run, Claude also asks you to confirm one total for the whole report and keeps count against it.
 
 Then follow **Option A** (Claude in the browser or desktop app) or **Option B** (Claude Code).
 
@@ -120,9 +122,9 @@ Run ad intel on Indian D2C skincare. Compare Minimalist, Mamaearth, The Derma Co
 | Claude does | You do |
 |---|---|
 | Proposes five competitors | Confirm them, or swap any |
-| States the expected Apify cost | Say yes before anything is charged |
+| Confirms your market and states the expected cost | Confirm one total budget before anything is charged |
 | Pulls, sorts and scores the ads | Wait; it takes several minutes |
-| Builds the report and states what the run cost | Read it, and check the claims before you share it |
+| Saves the report as a file on your computer and states what it cost | Open it in any browser, and check the claims before you share it |
 
 ### If something goes wrong
 
@@ -144,7 +146,7 @@ Run ad intel on Indian D2C skincare. Compare Minimalist, Mamaearth, The Derma Co
 | 3. Clean | Duplicates become variants (a signal of a winning ad). Empty libraries are reported as findings, not errors. |
 | 4. Score | Each distinct message gets a type (offer, product, lifestyle, problem/solution, proof, thought leadership) and four scores: hook, offer strength, call to action, and claim risk. |
 | 5. Show | Creatives are downloaded at run time (Meta's links expire in days) and checked against the copy, because images carry claims, prices and codes the text does not. |
-| 6. Report | A single HTML page: key findings, brand-by-brand mix, the best three ads, a filterable gallery, a claim-risk watchlist and the open space. |
+| 6. Report | A single HTML file with no JavaScript: key findings, brand-by-brand mix, the best three ads, a filterable gallery, a claim-risk watchlist and the open space. |
 
 ## How it is built
 
@@ -153,8 +155,13 @@ skills/cmo-plusplus-ad-intel/
   SKILL.md                     the workflow, safety rules and output checklist
   references/actors.md         exact Apify calls, spend caps and the traps each library hides
   references/scoring-rubric.md ad types, the four scores and how to find a real gap
-  assets/report-example.html   the report template (the skincare demo)
-docs/                          the live demo report, with one example creative
+  scripts/build_report.py      turns the report data into safe HTML
+  scripts/fetch_images.py      downloads ad images, with checks
+  scripts/budget.py            one spending limit for the whole report
+  assets/report-data.example.json  the data format
+demo/skincare.json             the data behind the live demo
+docs/                          the live demo report
+tests/                         checks for the three scripts
 ```
 
 A few things the skill does that a quick scrape does not:
@@ -166,8 +173,8 @@ A few things the skill does that a quick scrape does not:
 
 ## Safety and limits
 
-See [SECURITY.md](SECURITY.md). In short: no tokens in the repo or in chat, spend caps on every call, image downloads verified, reports private by default. The ad libraries do not show spend or results for commercial ads in India, so the tool never estimates either. Claim-risk notes are observations, not legal advice.
+Works for any market you name, on macOS, Windows or Linux (the scripts need Python 3.8+). See [SECURITY.md](SECURITY.md). In short: no tokens in the repo or in chat, one confirmed budget per report, image downloads verified, reports saved locally unless you ask to publish. The ad libraries do not show spend or results for commercial ads in India, so the tool never estimates either. Claim-risk notes are observations, not legal advice.
 
 ## Licence
 
-Code and text: [MIT](LICENSE). The example creative in `docs/img/` belongs to its brand, is reproduced for commentary only and is not covered by the MIT licence. To request removal, open an issue.
+Code and text: [MIT](LICENSE). The ad images in `docs/img/` belong to their brands, are reproduced for commentary only and are not covered by the MIT licence, and nor is the CMO++ name. To request removal, open an issue.

@@ -1,0 +1,91 @@
+{
+  "example": true,
+  "title": "Category name: competitor ad teardown",
+  "description": "One line on the brands, ads and libraries in this report.",
+  "branding": {
+    "name": "Your company",
+    "main": "#1f3a5f",
+    "accent": "#8a4b08"
+  },
+  "headline": "Three brands. 90 ads.",
+  "headline_accent": "One thing nobody says.",
+  "lede": "Two or three sentences on what the category is saying, in plain words.",
+  "brands": [
+    {
+      "name": "Brand A",
+      "mix": {
+        "offer": 12,
+        "product": 15,
+        "none": 3
+      },
+      "longest_days": 210
+    },
+    {
+      "name": "Brand B",
+      "mix": {
+        "problem": 14,
+        "lifestyle": 10,
+        "corporate": 6
+      }
+    },
+    {
+      "name": "Brand C",
+      "mix": {
+        "proof": 9,
+        "thought": 8
+      }
+    }
+  ],
+  "findings": [
+    {
+      "title": "A pattern, stated as a sentence",
+      "text": "The evidence, with counts and verbatim quotes."
+    }
+  ],
+  "ads": [
+    {
+      "id": "1000000000000001",
+      "brand": "Brand A",
+      "quote": "The hook, copied word for word",
+      "hook": 3,
+      "offer": 4,
+      "cta": 3,
+      "risk": 2
+    },
+    {
+      "id": "1000000002",
+      "library": "linkedin",
+      "brand": "Brand B",
+      "quote": "The hook, copied word for word",
+      "hook": 4,
+      "offer": 3,
+      "cta": 4,
+      "risk": 1
+    },
+    {
+      "id": "AR10000000000000000001/CR10000000000000000001",
+      "library": "google",
+      "brand": "Brand C",
+      "quote": "The hook, copied word for word",
+      "hook": 2,
+      "offer": 2,
+      "cta": 3,
+      "risk": 4
+    }
+  ],
+  "claims": [
+    {
+      "brand": "Brand C",
+      "quote": "The claim, copied word for word",
+      "note": "What a regulator or buyer might ask to see."
+    }
+  ],
+  "gap": {
+    "lead": "The open space is",
+    "accent": "this.",
+    "text": "Why it is open, and why this company can credibly claim it.",
+    "links": []
+  },
+  "method": "Libraries, country, date pulled, sample sizes, what was left out and why.",
+  "disclaimer": "Independent and not affiliated with any brand shown. Ads belong to their owners and are reproduced for review and commentary."
+}
