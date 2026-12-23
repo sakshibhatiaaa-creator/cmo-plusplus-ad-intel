@@ -1,0 +1,22 @@
+{
+  "name": "cmo-plusplus-ad-intel",
+  "version": "1.0.0",
+  "description": "Competitor ad intelligence for Claude: pulls live ads from the Meta, Google and LinkedIn ad libraries via Apify, classifies and scores every ad on hook, offer, claim risk and call to action, and builds a report with the real creatives and the category gap.",
+  "author": {
+    "name": "Sakshi D. Bhatia, CMO++"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-skill",
+    "claude-code-plugin",
+    "marketing",
+    "competitor-analysis",
+    "competitive-intelligence",
+    "meta-ad-library",
+    "google-ads",
+    "linkedin-ads",
+    "apify"
+  ],
+  "homepage": "https://sakshibhatiaaa-creator.github.io/cmo-plusplus-ad-intel/",
+  "repository": "https://github.com/sakshibhatiaaa-creator/cmo-plusplus-ad-intel"
+}

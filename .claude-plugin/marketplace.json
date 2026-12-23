@@ -1,0 +1,11 @@
+{
+  "name": "cmo-plusplus",
+  "owner": { "name": "Sakshi D. Bhatia, CMO++" },
+  "plugins": [
+    {
+      "name": "cmo-plusplus-ad-intel",
+      "source": "./",
+      "description": "Competitor ad intelligence: Meta, Google and LinkedIn ad libraries, scored and reported."
+    }
+  ]
+}
