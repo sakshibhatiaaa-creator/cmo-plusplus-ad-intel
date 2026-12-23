@@ -87,6 +87,14 @@ class Report(unittest.TestCase):
             data["claims"][0]["brand"] = names[2]
             self.assert_inert(self.build(data))
 
+    def test_labels_do_not_assume_meta(self):
+        data = copy.deepcopy(EXAMPLE)
+        data["brands"][0]["mix"] = {}
+        data["brands"][1]["mix"] = {"corporate": 90}
+        page = self.build(data)
+        self.assertIn("No ads found", page)
+        self.assertNotIn("Meta ad", page)
+
     def test_bad_values_are_refused(self):
         cases = [
             lambda d: d["ads"][0].update(hook="5"), lambda d: d["ads"][0].update(hook=True),
@@ -158,6 +166,13 @@ class Download(unittest.TestCase):
                 json.dump(links, f)
             self.assertEqual(quiet(fi.main, [listing, out]), 1)
             self.assertEqual(os.listdir(out), ["good.jpg"])
+
+
+class Certificates(unittest.TestCase):
+    def test_checking_is_on_and_certificates_are_loaded(self):
+        context = fi.tls_context()
+        self.assertEqual(context.verify_mode, fi.ssl.CERT_REQUIRED)
+        self.assertTrue(context.check_hostname)
 
 
 class Budget(unittest.TestCase):

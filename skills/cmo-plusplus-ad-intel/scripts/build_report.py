@@ -185,7 +185,7 @@ footer{padding:44px 0 64px;font-size:14.5px;color:var(--mute)}footer p{max-width
 def build(data, images, public=False):
     d = obj(data, "report", ("title", "description", "headline", "headline_accent", "lede", "branding", "brands",
                              "ads", "method", "disclaimer"),
-            ("example", "nav", "findings", "longevity", "claims", "gap", "share_image", "credit"))
+            ("example", "mix_note", "nav", "findings", "longevity", "claims", "gap", "share_image", "credit"))
     b = obj(d["branding"], "branding", ("name",), ("suffix", "url", "main", "accent", "google_fonts"))
     main_c = match(b.get("main", "#1f3a5f"), "branding.main", r"#[0-9a-fA-F]{6}")
     accent = match(b.get("accent", "#8a4b08"), "branding.accent", r"#[0-9a-fA-F]{6}")
@@ -201,8 +201,8 @@ def build(data, images, public=False):
         if name in names:
             raise Bad("%s: %s appears twice" % (w, name))
         mix = obj(x["mix"], w + ".mix", (), TYPES)
-        mix = {k: whole(mix[k], w + ".mix." + k, 0, 60) for k in TYPES if k in mix}
-        whole(sum(mix.values()), w + ".mix total", 0, 60)
+        mix = {k: whole(mix[k], w + ".mix." + k, 0, 200) for k in TYPES if k in mix}
+        whole(sum(mix.values()), w + ".mix total", 0, 200)
         days = x.get("longest_days")
         if days is not None:
             whole(days, w + ".longest_days", 0, 10000)
@@ -261,12 +261,13 @@ def build(data, images, public=False):
 
     used = [k for k in TYPES if any(m.get(k) for _, m, _, _ in brands)]
     if used:
-        o.append('<section class="w"><h2>What each brand leads with</h2><p class="sub">Each dot is one %sad from the sample.</p><div class="waf">' % ("Meta " if meta_only else ""))
+        o.append('<section class="w"><h2>What each brand leads with</h2><p class="sub">%s</p><div class="waf">'
+                 % e(text(d.get("mix_note", "Each dot is one ad from the sample."), "mix_note", 200)))
         for name, mix, _, _ in brands:
             shown = [(k, n) for k, n in mix.items() if n]
             o.append('<div><h3>%s</h3><div class="dots" aria-hidden="true">%s</div><p>%s</p></div>' % (
                 e(name), "".join('<i class="c-%s"></i>' % k * n for k, n in shown),
-                "<br>".join("%s %d" % (TYPES[k][0], n) for k, n in shown) or "No Meta ads found"))
+                "<br>".join("%s %d" % (TYPES[k][0], n) for k, n in shown) or "No ads found"))
         o.append('</div><div class="leg">%s</div></section>' % "".join('<span><i class="c-%s"></i>%s</span>' % (k, TYPES[k][0]) for k in used))
 
     found = rows(d.get("findings", []), "findings", 8)

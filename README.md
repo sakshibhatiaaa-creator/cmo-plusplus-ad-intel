@@ -173,7 +173,7 @@ A few things the skill does that a quick scrape does not:
 
 ## Safety and limits
 
-Works for any market you name, on macOS, Windows or Linux (the scripts need Python 3.8+). See [SECURITY.md](SECURITY.md). In short: no tokens in the repo or in chat, one confirmed budget per report, image downloads verified, reports saved locally unless you ask to publish. The ad libraries do not show spend or results for commercial ads in India, so the tool never estimates either. Claim-risk notes are observations, not legal advice.
+Works for any market you name, (the scripts need Python 3.8+; designed for macOS, Windows and Linux, tested on macOS). See [SECURITY.md](SECURITY.md). In short: no tokens in the repo or in chat, one confirmed budget per report, image downloads verified, reports saved locally unless you ask to publish. The ad libraries do not show spend or results for most commercial ads, so the tool never estimates either. Claim-risk notes are observations, not legal advice.
 
 ## Licence
 

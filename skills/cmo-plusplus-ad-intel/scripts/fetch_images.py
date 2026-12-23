@@ -10,9 +10,11 @@ Only https links on Meta's and LinkedIn's image servers are fetched, redirects
 included.
 Each file must really be a JPEG, PNG or WebP image, and is capped in size.
 """
+import http.client
 import json
 import os
 import re
+import ssl
 import sys
 import urllib.error
 import urllib.request
@@ -53,6 +55,22 @@ class SameHosts(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
+CA_FILES = ("/etc/ssl/cert.pem", "/etc/ssl/certs/ca-certificates.crt", "/etc/pki/tls/certs/ca-bundle.crt")
+
+
+def tls_context():
+    """Certificate checking stays on. Some Python installs (python.org on macOS)
+    ship with no certificates, so fall back to the ones the system provides."""
+    context = ssl.create_default_context()
+    paths = ssl.get_default_verify_paths()
+    if not paths.cafile and not context.cert_store_stats()["x509_ca"]:
+        for path in CA_FILES:
+            if os.path.isfile(path):
+                context.load_verify_locations(cafile=path)
+                break
+    return context
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     if len(argv) != 2:
@@ -64,7 +82,7 @@ def main(argv=None):
         print("STOP: expected up to %d name: link pairs." % MAX_FILES, file=sys.stderr)
         return 2
     os.makedirs(argv[1], exist_ok=True)
-    opener = urllib.request.build_opener(SameHosts())
+    opener = urllib.request.build_opener(SameHosts(), urllib.request.HTTPSHandler(context=tls_context()))
     failed = 0
     for name, url in items.items():
         try:
@@ -83,9 +101,13 @@ def main(argv=None):
             with open(os.path.join(argv[1], name + "." + kind), "wb") as out:
                 out.write(data)
             print("saved   %s.%s" % (name, kind))
-        except (ValueError, OSError) as e:
+        except (ValueError, OSError, http.client.HTTPException) as e:
             failed += 1
             print("skipped %r: %s" % (name[:60], e), file=sys.stderr)
+            if "CERTIFICATE_VERIFY_FAILED" in str(e):
+                print("Python cannot check certificates. Set SSL_CERT_FILE to your system's CA file, "
+                      "or run 'Install Certificates.command' from your Python folder. Do not turn checking off.",
+                      file=sys.stderr)
     return 1 if failed else 0
 
 

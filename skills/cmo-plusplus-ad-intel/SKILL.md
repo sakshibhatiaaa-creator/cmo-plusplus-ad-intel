@@ -62,7 +62,7 @@ Then build:
 python3 scripts/build_report.py <run>/report.json --images <run>/img --out <run>/report.html
 ```
 
-**Running the scripts.** They need Python 3.8 or later and nothing else, on macOS, Linux or Windows. Use `python3`; if that is missing try `python`, then on Windows `py -3`. Paths with spaces need quotes. If there is no Python at all, do not write HTML by hand: give the user the findings and the scored table as Markdown and CSV, keep to the confirmed total by adding up the run caps yourself, and say why.
+**Running the scripts.** The `scripts/` and `assets/` folders are inside this skill's own folder (where this SKILL.md is), not the user's project: call each script by its full path. Put the run folder, with the budget file, images and report, in the user's working directory. The scripts need Python 3.8 or later and nothing else, on macOS, Linux or Windows. Use `python3`; if that is missing try `python`, then on Windows `py -3`. Paths with spaces need quotes. If there is no Python at all, do not write HTML by hand: give the user the findings and the scored table as Markdown and CSV, keep to the confirmed total by adding up the run caps yourself, and say why.
 
 **Sharing.** Give the user the path to the local file. If they ask for a link and you have a publishing tool that creates pages private to them (for example `publish_files`), build with `--folder`, create a **new** page (never reuse an existing one), then read its sharing setting (`get_artifact`, field `read`). Say it is private only if that shows `owner`. If it shows anything else, or cannot be checked, tell the user plainly and stop sharing it. With no such tool, the local file is the export.
 

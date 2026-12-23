@@ -33,14 +33,14 @@ callOptions: the amount reserved for this run (see Budget). Cost about USD 0.005
 
 Fields inside arrays need an index (`snapshot.cards.0.body`); `snapshot.cards.body` returns nothing. When dynamic (DCO) or catalogue ads show `{{product.brand}}` as their body, the real copy is in `snapshot.cards.0.body`.
 
-**Images (second pass, scored ads only):** `adArchiveID,snapshot.images.0.resizedImageUrl,snapshot.videos.0.videoPreviewImageUrl,snapshot.cards.0.resizedImageUrl,snapshot.cards.0.videoPreviewImageUrl`. The links point to `fbcdn.net` and expire (the `oe=` parameter is the expiry in hex Unix time, usually a few days out), so download during the run. A link that has expired or been altered returns a short text error such as "URL signature mismatch" instead of an image: check every file with `file` and drop non-images. The Apify dataset itself cannot be fetched with plain `curl` (403 without a token); use the connector, never paste a token.
+**Images (second pass, scored ads only):** `adArchiveID,snapshot.images.0.resizedImageUrl,snapshot.videos.0.videoPreviewImageUrl,snapshot.cards.0.resizedImageUrl,snapshot.cards.0.videoPreviewImageUrl`. The links point to `fbcdn.net` and expire (the `oe=` parameter is the expiry in hex Unix time, usually a few days out), so download during the run. Download with `scripts/fetch_images.py`, which refuses anything that is not a real image (an expired or altered link returns a short text error). The Apify dataset itself cannot be fetched without a token; use the connector, never paste a token.
 
 **Traps.**
 - `totalCount` on the first item of a keyword URL is Meta's own count. If it is above 0 but no rows came back, report "N ads match, copy not retrievable" and give the Ad Library link. Never report that as zero.
 - Drop catalogue (DPA) ads run by retailers. A brand's own catalogue ads are fine, but the first card may show a product unrelated to the copy.
 - `collationCount` above 1 means Meta grouped near-identical versions: the ad is being scaled. Identical copy across rows means one message in several formats; count once, note the variants.
 - Page pulls return everything the page sells. Decide what is in scope and say so.
-- Spend and reach exist only for EU or political ads. Do not expect them in India.
+- Spend and reach exist only for EU or political ads. Do not expect them elsewhere.
 
 ## Google Ads Transparency Center: `silva95gustavo/google-ads-scraper`
 

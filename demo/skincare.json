@@ -365,5 +365,6 @@
   },
   "method": "Data from the Meta Ad Library (30 active ads per brand page), Google Ads Transparency Center (25 per brand domain) and LinkedIn Ad Library (a name search of the last 90 days found no ads from these brands), pulled on 21 December 2026 for India. These are samples, not totals. Ten Meta ads had no readable copy and are counted, not scored. Scores use the ad copy with the still image or opening frame; full videos were not watched. The libraries do not show spend or results for commercial ads in India, so nothing here estimates either.",
   "credit": "Built by Sakshi D. Bhatia, CMO++. sakshi@cmoplusplus.com",
-  "disclaimer": "Independent and not affiliated with or commissioned by any brand shown. Ads are reproduced for review and commentary, and belong to their owners. To request removal, email us."
+  "disclaimer": "Independent and not affiliated with or commissioned by any brand shown. Ads are reproduced for review and commentary, and belong to their owners. To request removal, email us.",
+  "mix_note": "Each dot is one Meta ad, from a sample of 30 active ads per brand."
 }
