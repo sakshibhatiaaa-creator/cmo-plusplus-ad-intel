@@ -12,4 +12,4 @@
 
 **Claim-risk notes are observations, not legal advice.**
 
-To report a vulnerability, use "Report a vulnerability" on the Security tab, not a public issue.
+To report a vulnerability, use "Report a vulnerability" on the Security tab, or email sakshi@cmoplusplus.com. Please do not open a public issue.

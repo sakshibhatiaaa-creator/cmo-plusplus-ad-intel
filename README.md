@@ -10,7 +10,7 @@ Type a company's name. Claude finds its five closest competitors, pulls a sample
 
 This is code you run yourself, in your own Claude, on your own Apify account. It is not a hosted service.
 
-**Built by Sakshi D. Bhatia, CMO++**
+**Built by Sakshi D. Bhatia, CMO++** · Questions, feedback or want this run for your category? [sakshi@cmoplusplus.com](mailto:sakshi@cmoplusplus.com)
 
 ---
 

@@ -40,7 +40,7 @@ Most actors return the most recent N ads, not the full set. Say "sample of the 3
 
 **Step 6: Find the pattern and the gap.** Per brand: dominant message, dominant type, average scores, best ad. Across the category: the crowded claims, the open space, the claims that carry regulatory risk, and the channels nobody uses. Then the one-sentence gap, tested against what the focus company can credibly back (rules in `scoring-rubric.md`). If no real gap survives, say so rather than inventing one.
 
-**Step 7: Build the report.** Copy `assets/report-example.html` (a public skincare teardown, December 2026) and keep its structure, CSS and script. It shows one creative as an example; an ad object with an `img` value shows its picture, so give every scored Meta ad one in a private report. Replace all content: title, hero, stats, findings, the `brands` and `ads` arrays, the claim-risk table, the gap and the method note. No text from the example may survive into a new report. Sections, in order:
+**Step 7: Build the report.** Copy `assets/report-example.html` (a public skincare teardown, December 2026) and keep its structure, CSS and script. It shows one creative as an example; an ad object with an `img` value shows its picture, so give every scored Meta ad one in a private report. Replace all content: title, hero, stats, findings, the `brands` and `ads` arrays, the claim-risk table, the gap and the method note. No text from the example may survive into a new report, including the author's name and email in the footer. Sections, in order:
 1. Headline and lede: the category in one sentence.
 2. Key figures: ads read per library, including zeros.
 3. What stands out: five or six findings, each traceable to ads.
